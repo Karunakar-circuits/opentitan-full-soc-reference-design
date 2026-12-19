@@ -1,0 +1,15 @@
+# Final evidence checklist
+- [ ] Official source commit captured.
+- [ ] Tool versions and host environment captured.
+- [ ] Architecture diagram traced to selected top-level docs.
+- [ ] IP integration/address map documented.
+- [ ] Secure boot and lifecycle flow explained.
+- [ ] Baseline build log archived.
+- [ ] Lint output reviewed.
+- [ ] IP-level regression logs archived.
+- [ ] Chip-level software test logs archived.
+- [ ] Security tests and countermeasure evidence archived.
+- [ ] Assertions/formal results archived where applicable.
+- [ ] Coverage report reviewed.
+- [ ] Actual VCD/FST waveform captured and annotated.
+- [ ] Final report includes limitations and reproducibility steps.

@@ -1,0 +1,13 @@
+Area,Scenario,Expected behavior,Evidence,Status
+SoC reset,Power-on reset and release,Documented reset state and startup,Waveform/log,Not run
+TL-UL,Read/write and backpressure,Protocol-compliant response,Protocol assertions,Not run
+TL-UL,Denied/invalid access,Error/denial behavior per spec,Regression log,Not run
+ROM controller,ROM integrity check,Integrity error handled safely,Test log,Not run
+Lifecycle,Illegal transition attempt,Transition rejected and alert/policy followed,Security DV log,Not run
+Alert handler,Alert escalation,Configured class policy applied,Waveform/log,Not run
+Entropy,Health-test error,Error propagated and consumer behavior safe,Regression log,Not run
+CSRNG/EDN,Request/reseed/response,Correct handshakes and data delivery,Scoreboard,Not run
+AES/HMAC/KMAC,Known-answer tests,Output matches reference model,Unit DV log,Not run
+Key manager,Invalid state/key request,Access rejected per lifecycle/key policy,Security DV log,Not run
+Debug,Debug request in locked lifecycle,Debug remains unavailable,Regression log,Not run
+Chip integration,Software peripheral transaction,CPU to bus to IP response correct,Software test/log,Not run
